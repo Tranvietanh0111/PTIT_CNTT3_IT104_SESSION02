@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let phoneBook = [];
+      function addContact(name, phone, email) {
+        const contact = {
+          name: name,
+          phone: phone,
+          email: email
+        };
+        phoneBook.push(contact);
+
+      }
+
+      function displayContact() {
+        if(phoneBook.length === 0) {
+          console.log("Danh bạ rỗng");
+        } else {
+          console.log("Danh sách liên hệ:");
+          phoneBook.forEach((contact, index) => {
+            console.log(
+              `${index + 1}. Tên: ${contact.name}, Số điện thoại: ${contact.phone}, Email: ${contact.email}`
+            );
+          });
+
+        }
+
+      }
+
+      addContact("Nguyen Van A", "0123456789", "ssafsaf@gmail.com");
+      addContact("Nguyen Van B", "0987654321", "sdfds@gmail.com");
+      displayContact();
+    </script>
+  </body>
+</html>
